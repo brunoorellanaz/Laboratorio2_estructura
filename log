@@ -34,3 +34,15 @@ Thu Mar 26 07:22:35 PM UTC 2026:
 Thu Mar 26 07:22:45 PM UTC 2026: 
  tests:  0|0
 ce04c98
+Thu Mar 26 07:29:49 PM UTC 2026: 
+ list.c | 9 +++++++++
+ 1 file changed, 9 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:99:9: error: ‘lista’ undeclared (first use in this function); did you mean ‘list’?
+   99 |         lista -> current -> head = der;
+      |         ^~~~~
+      |         list
+list.c:99:9: note: each undeclared identifier is reported only once for each function it appears in
+825d600

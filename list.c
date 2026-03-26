@@ -95,6 +95,15 @@ void * popCurrent(List * list) {
 
     void *dato = list -> current -> data;
 
+    if (izq == NULL){
+        lista -> current -> head = der;
+        lista -> current -> prev = NULL;
+    }
+    if (der == NULL){
+        lista -> current -> prev -> next = NULL;
+        lista -> current = NULL;
+    }
+    
     izq -> next = der;
     der -> prev = izq;
     list -> current = der;
