@@ -97,7 +97,7 @@ void * popCurrent(List * list) {
 
     if (izq == NULL){
         list -> head = list -> current -> next;
-        list -> current -> prev = NULL;
+        list -> head -> prev = NULL;
     }
     else if (der == NULL){
         list -> current -> prev -> next = NULL;
