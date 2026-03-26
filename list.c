@@ -90,14 +90,14 @@ void * popBack(List * list) {
 
 void * popCurrent(List * list) {
 
-    Node * izq = list -> tail;
-    Node * der = list -> head;
+    Node * izq = list -> current -> prev;
+    Node * der = list -> current -> next;
 
     void *dato = list -> current -> data;
 
     if (izq == NULL){
         list -> head = list -> current -> next;
-        list -> head -> prev = NULL;
+        list -> current -> prev = NULL;
     }
     else if (der == NULL){
         list -> current -> prev -> next = NULL;
