@@ -103,10 +103,12 @@ void * popCurrent(List * list) {
         list -> current -> prev -> next = NULL;
         list -> current = NULL;
     }
-    
-    izq -> next = der;
-    der -> prev = izq;
-    list -> current = der;
+    else {
+        izq -> next = der;
+        der -> prev = izq;
+        list -> current = der;
+        
+    }
     
     return dato;
 }
