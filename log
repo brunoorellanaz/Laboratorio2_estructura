@@ -46,3 +46,13 @@ list.c:99:9: error: ‘lista’ undeclared (first use in this function); did you
       |         list
 list.c:99:9: note: each undeclared identifier is reported only once for each function it appears in
 825d600
+Thu Mar 26 07:30:03 PM UTC 2026: 
+ list.c | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:99:25: error: ‘Node’ has no member named ‘head’
+   99 |         list -> current -> head = der;
+      |                         ^~
+420dc42
