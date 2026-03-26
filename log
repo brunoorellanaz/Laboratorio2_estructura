@@ -10,3 +10,19 @@ Thu Mar 26 07:03:49 PM UTC 2026:
  tests:  0|6
 total_score: 0/60
 0421508
+Thu Mar 26 07:22:18 PM UTC 2026: 
+ list.c | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:96:10: error: variable or field ‘dato’ declared void
+   96 |     void dato = list -> current -> data;
+      |          ^~~~
+list.c:96:17: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   96 |     void dato = list -> current -> data;
+      |                 ^~~~
+list.c:102:12: error: returning ‘int’ from a function with return type ‘void *’ makes pointer from integer without a cast [-Wint-conversion]
+  102 |     return dato;
+      |            ^~~~
+d6f77d2
