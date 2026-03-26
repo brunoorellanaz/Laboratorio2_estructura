@@ -100,8 +100,8 @@ void * popCurrent(List * list) {
         list -> head -> prev = NULL;
     }
     else if (der == NULL){
+        list -> tail = list -> current -> prev;
         list -> current -> prev -> next = NULL;
-        list -> current = NULL;
         
     }
     else {
