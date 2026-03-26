@@ -93,7 +93,7 @@ void * popCurrent(List * list) {
     Node * izq = list -> current -> prev;
     Node * der = list -> current -> next;
 
-    void dato = list -> current -> data;
+    void *dato = list -> current -> data;
 
     izq -> next = der;
     der -> prev = izq;
