@@ -150,3 +150,17 @@ Thu Mar 26 07:53:12 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 db80e80
+Thu Mar 26 07:59:35 PM UTC 2026: 
+ list.c | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:36:14: error: ‘*new_list.head’ is used uninitialized [-Werror=uninitialized]
+   36 |     new_list -> head -> next = NULL;
+      |     ~~~~~~~~~^~~~~~~
+list.c:37:14: error: ‘*new_list.tail’ is used uninitialized [-Werror=uninitialized]
+   37 |     new_list -> tail -> prev = NULL;
+      |     ~~~~~~~~~^~~~~~~
+cc1: all warnings being treated as errors
+6d91501
