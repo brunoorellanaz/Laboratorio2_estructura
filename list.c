@@ -53,6 +53,7 @@ void * firstList(List * list) {
     else return NULL;
 }
 
+
 void * nextList(List * list) {
     Node * aux = list -> current;
     aux = aux -> next;
