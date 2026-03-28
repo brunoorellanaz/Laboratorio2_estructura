@@ -355,3 +355,29 @@ list.c:65:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 49c944c
+Sat Mar 28 04:20:21 AM UTC 2026: 
+ list.c | 5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:61:13: error: ‘Node’ has no member named ‘list’
+   61 |         aux -> list -> current = aux -> list -> current -> next
+      |             ^~
+list.c:61:38: error: ‘Node’ has no member named ‘list’
+   61 |         aux -> list -> current = aux -> list -> current -> next
+      |                                      ^~
+list.c:61:64: error: expected ‘;’ before ‘return’
+   61 |         aux -> list -> current = aux -> list -> current -> next
+      |                                                                ^
+      |                                                                ;
+   62 |         return dato;
+      |         ~~~~~~                                                  
+list.c:59:11: error: unused variable ‘dato’ [-Werror=unused-variable]
+   59 |     void *dato = aux -> next -> data;
+      |           ^~~~
+list.c:66:1: error: control reaches end of non-void function [-Werror=return-type]
+   66 | }
+      | ^
+cc1: all warnings being treated as errors
+af4a7e1
