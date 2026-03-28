@@ -486,3 +486,8 @@ list.c:59:27: error: ‘List’ {aka ‘struct List’} has no member named ‘n
    59 |         void *dato = list -> next -> data;
       |                           ^~
 9246051
+Sat Mar 28 04:32:17 AM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|0
+fb15a71
