@@ -46,7 +46,7 @@ List * createList() {
 
 void * firstList(List * list) {
     Node * aux = list -> head;
-    void dato = aux -> data;
+    void *dato = aux -> data;
     return dato;
 }
 
