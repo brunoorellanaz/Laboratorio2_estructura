@@ -58,7 +58,7 @@ void * nextList(List * list) {
     Node * aux = list -> current;
     if (aux -> next != NULL){
         aux = aux -> next;
-        return aux;    
+        return *aux;    
     }
     else return NULL;
      

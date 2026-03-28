@@ -341,3 +341,17 @@ Sat Mar 28 04:18:19 AM UTC 2026:
  tests:  3|4
 total_score: 25/60
 9f117b7
+Sat Mar 28 04:18:39 AM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:61:16: error: incompatible types when returning type ‘Node’ but ‘void *’ was expected
+   61 |         return *aux;
+      |                ^~~~
+list.c:65:1: error: control reaches end of non-void function [-Werror=return-type]
+   65 | }
+      | ^
+cc1: all warnings being treated as errors
+49c944c
