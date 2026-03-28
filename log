@@ -462,3 +462,17 @@ Sat Mar 28 04:31:26 AM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 6ec3d2a
+Sat Mar 28 04:31:51 AM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:60:27: error: ‘List’ {aka ‘struct List’} has no member named ‘next’
+   60 |         void *dato = list -> next -> data;
+      |                           ^~
+list.c:58:12: error: unused variable ‘aux’ [-Werror=unused-variable]
+   58 |     Node * aux = list -> current;
+      |            ^~~
+cc1: all warnings being treated as errors
+3c3ffcd
