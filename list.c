@@ -47,13 +47,14 @@ List * createList() {
 void * firstList(List * list) {
     Node * aux = list -> head;
     void *dato = aux -> data;
-    return dato;
+    return *dato;
 }
 
 void * nextList(List * list) {
     Node * aux = list -> current;
     aux = aux -> next;
     return NULL;
+     
 }
 
 // 3. Programe las funciones void * lastList(List * list) y void * prevList(List * list).
