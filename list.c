@@ -56,7 +56,7 @@ void * firstList(List * list) {
 
 void * nextList(List * list) {
     Node * aux = list -> current;
-    if (list -> current -> next != NULL){
+    if (list -> next != NULL){
         void *dato = aux -> next -> data;
         list -> current = list -> current -> next;
         return dato;    
