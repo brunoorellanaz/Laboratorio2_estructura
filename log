@@ -381,3 +381,16 @@ list.c:66:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 af4a7e1
+Sat Mar 28 04:20:41 AM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:61:13: error: ‘Node’ has no member named ‘list’
+   61 |         aux -> list -> current = aux -> list -> current -> next;
+      |             ^~
+list.c:61:38: error: ‘Node’ has no member named ‘list’
+   61 |         aux -> list -> current = aux -> list -> current -> next;
+      |                                      ^~
+df1355b
