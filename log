@@ -241,3 +241,23 @@ list.c:51:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 1886414
+Sat Mar 28 02:48:58 AM UTC 2026: 
+ list.c | 7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c:48:5: error: expected identifier or ‘(’ before ‘if’
+   48 |     if (list -> head != NULL){
+      |     ^~
+list.c:53:5: error: expected identifier or ‘(’ before ‘else’
+   53 |     else return NULL;
+      |     ^~~~
+list.c:54:1: error: expected identifier or ‘(’ before ‘}’ token
+   54 | }
+      | ^
+list.c: In function ‘firstList’:
+list.c:47:32: error: control reaches end of non-void function [-Werror=return-type]
+   47 | void * firstList(List * list) {}
+      |                                ^
+cc1: all warnings being treated as errors
+fbedc18
