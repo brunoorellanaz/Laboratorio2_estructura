@@ -394,3 +394,16 @@ list.c:61:38: error: ‘Node’ has no member named ‘list’
    61 |         aux -> list -> current = aux -> list -> current -> next;
       |                                      ^~
 df1355b
+Sat Mar 28 04:21:08 AM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:61:13: error: ‘Node’ has no member named ‘current’
+   61 |         aux -> current = aux -> current -> next;
+      |             ^~
+list.c:61:30: error: ‘Node’ has no member named ‘current’
+   61 |         aux -> current = aux -> current -> next;
+      |                              ^~
+e6458d0
