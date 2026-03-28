@@ -186,3 +186,22 @@ list.c:50:12: error: returning ‘int’ from a function with return type ‘voi
    50 |     return dato;
       |            ^~~~
 6b9122b
+Sat Mar 28 02:25:52 AM UTC 2026: 
+ list.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘firstList’:
+list.c:48:34: error: ‘Node’ has no member named ‘head’
+   48 |     Node * aux = list -> current ->  head;
+      |                                  ^~
+list.c:49:10: error: variable or field ‘dato’ declared void
+   49 |     void dato = aux -> data;
+      |          ^~~~
+list.c:49:17: error: initialization of ‘int’ from ‘void *’ makes integer from pointer without a cast [-Wint-conversion]
+   49 |     void dato = aux -> data;
+      |                 ^~~
+list.c:50:12: error: returning ‘int’ from a function with return type ‘void *’ makes pointer from integer without a cast [-Wint-conversion]
+   50 |     return dato;
+      |            ^~~~
+a358176
