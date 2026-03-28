@@ -476,3 +476,13 @@ list.c:58:12: error: unused variable ‘aux’ [-Werror=unused-variable]
       |            ^~~
 cc1: all warnings being treated as errors
 3c3ffcd
+Sat Mar 28 04:32:03 AM UTC 2026: 
+ list.c | 1 -
+ 1 file changed, 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘nextList’:
+list.c:59:27: error: ‘List’ {aka ‘struct List’} has no member named ‘next’
+   59 |         void *dato = list -> next -> data;
+      |                           ^~
+9246051
