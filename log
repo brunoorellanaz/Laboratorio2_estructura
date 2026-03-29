@@ -609,3 +609,11 @@ list.c:74:17: error: ‘List’ {aka ‘struct List’} has no member named ‘n
    74 |     while (list -> next != NULL){
       |                 ^~
 74f7982
+Sun Mar 29 02:43:20 AM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘lastList’:
+list.c:74:17: error: ‘List’ {aka ‘struct List’} has no member named ‘next’
+   74 |     while (list -> next != NULL){
+      |                 ^~
+f736453
