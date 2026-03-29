@@ -132,6 +132,7 @@ void pushCurrent(List * list, void * data) {
         new_node -> prev = list -> current;
         list -> current -> next = new_node;
         new_node -> next = NULL;
+        list -> tail = new_node;
     }
     else{
         new_node -> prev = list -> current;
