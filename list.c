@@ -97,7 +97,7 @@ void * prevList(List * list) {
 
 void pushFront(List * list, void * data) {
     Node * new_node = createNode( data);
-    if (list != NULL){
+    if (list -> current != NULL){
         
         Node * act = list -> current;
     
