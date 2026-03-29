@@ -73,7 +73,7 @@ void * lastList(List * list) {
     void * dato = NULL;
     while (act -> next != NULL){
         if (act -> next == NULL) dato = act -> data;
-        else act = act -> next;
+        act = act -> next;
     }
     return dato;
 }
