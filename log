@@ -617,3 +617,9 @@ list.c:74:17: error: ‘List’ {aka ‘struct List’} has no member named ‘n
    74 |     while (list -> next != NULL){
       |                 ^~
 f736453
+Sun Mar 29 02:45:18 AM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+ tests:  6|3
+total_score: 30/60
+924b354
