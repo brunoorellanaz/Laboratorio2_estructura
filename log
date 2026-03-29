@@ -569,3 +569,21 @@ list.c:80:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 d4399c9
+Sun Mar 29 02:22:59 AM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘lastList’:
+list.c:75:19: error: unused variable ‘dato’ [-Werror=unused-variable]
+   75 |             void *dato = act -> data;
+      |                   ^~~~
+list.c:79:12: error: ‘dato’ undeclared (first use in this function)
+   79 |     return dato;
+      |            ^~~~
+list.c:79:12: note: each undeclared identifier is reported only once for each function it appears in
+list.c:80:1: error: control reaches end of non-void function [-Werror=return-type]
+   80 | }
+      | ^
+cc1: all warnings being treated as errors
+8d0fcb0

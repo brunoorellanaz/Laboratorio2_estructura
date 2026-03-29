@@ -70,8 +70,8 @@ void * nextList(List * list) {
 
 void * lastList(List * list) {    
     Node *act = list -> current;
-    while (list -> next != NULL){
-        if (list -> next == NULL){
+    while (act -> next != NULL){
+        if (act -> next == NULL){
             void *dato = act -> data;
         }
         else act = act -> next;
