@@ -75,6 +75,7 @@ void * lastList(List * list) {
         act = act -> next;
     }
     if (act -> next == NULL) dato = act -> data;
+    list -> current = act;
     return dato;
 }
 
