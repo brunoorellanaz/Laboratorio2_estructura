@@ -673,3 +673,20 @@ Sun Mar 29 03:15:43 AM UTC 2026:
  tests:  10|2
 total_score: 40/60
 5cf5fc8
+Sun Mar 29 05:16:01 PM UTC 2026: 
+ list.c | 13 +++++++++++++
+ 1 file changed, 13 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushFront’:
+list.c:99:5: error: ‘new_node’ undeclared (first use in this function)
+   99 |     new_node = createNode( data);
+      |     ^~~~~~~~
+list.c:99:5: note: each undeclared identifier is reported only once for each function it appears in
+list.c:102:17: error: ‘List’ {aka ‘struct List’} has no member named ‘prev’
+  102 |     while (list -> prev != NULL){
+      |                 ^~
+list.c:103:18: error: ‘List’ {aka ‘struct List’} has no member named ‘prev’
+  103 |         if( list -> prev == NULL){
+      |                  ^~
+4553d5b
