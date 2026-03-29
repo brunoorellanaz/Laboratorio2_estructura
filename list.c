@@ -109,7 +109,7 @@ void pushFront(List * list, void * data) {
             act = act -> prev;
         }
         list -> current = act;
-        list -> tail = NULL;
+        list -> tail = list -> head;
     }
     else list -> head = new_node;
     
