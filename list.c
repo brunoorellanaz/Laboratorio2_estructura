@@ -68,8 +68,15 @@ void * nextList(List * list) {
 //   - La primera retorna el dato del último elemento en la lista y actualiza el current al nodo correspondiente.
 //   - La segunda función retorna el dato del nodo anterior a current y actualiza el current para que apunte a ese nodo.
 
-void * lastList(List * list) {
-    return NULL;
+void * lastList(List * list) {    
+    Node *act = list -> current;
+    while (act -> next != NULL){
+        if (act -> next != NULL){
+            void *dato = act -> data;
+        }
+        else act = act -> next;
+    }
+    return dato;
 }
 
 void * prevList(List * list) {
