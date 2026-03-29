@@ -97,21 +97,17 @@ void * prevList(List * list) {
 
 void pushFront(List * list, void * data) {
     Node * new_node = createNode( data);
-    if (list -> current != NULL){
-        
-        Node * act = list -> current;
-    
-        while (act -> prev != NULL){
-            if( act -> prev == NULL){
-                list -> tail = list -> head;
-                list -> head = new_node;
-                list -> head -> next = list -> current;
-            }
-            act = act -> prev;
-        }
-        list -> current = act;
+
+    if (list -> head == NULL){
+        list -> head = new_node;
+        list -> tail = new_node;
+        list -> current = new_node;
+    //lista vacia
     }
-    else list -> head = new_node;
+    else{
+        new_node -> next = list -> head;
+        list -> head = new_node;
+    }
     
 }
 
