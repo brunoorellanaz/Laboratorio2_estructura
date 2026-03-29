@@ -81,7 +81,7 @@ void * lastList(List * list) {
 
 void * prevList(List * list) {
     Node * act = list -> current;
-    if (act -> prev != NULL){
+    if (act -> prev != NULL && list != NULL){
         void * dato = act -> prev -> data;
         list -> current = act -> prev;
         return dato;
