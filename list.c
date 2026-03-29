@@ -80,7 +80,10 @@ void * lastList(List * list) {
 }
 
 void * prevList(List * list) {
-    return NULL;
+    Node * act = list -> current;
+    void * dato = act -> prev;
+    list -> current = act -> prev;
+    return dato;
 }
 
 // 4. Programe la función void pushFront(List * list, void * data), la cual agrega un dato al comienzo de la lista.
