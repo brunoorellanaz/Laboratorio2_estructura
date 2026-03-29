@@ -128,6 +128,8 @@ void pushCurrent(List * list, void * data) {
     //lista vacia
     }
     else{
+        new_node -> prev = list -> current;
+        new_node -> next = list -> current -> next;
         list -> current -> next -> prev = new_node;
         list -> current -> next = new_node;
     }
