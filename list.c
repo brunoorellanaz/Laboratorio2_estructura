@@ -127,13 +127,20 @@ void pushCurrent(List * list, void * data) {
         list -> current = new_node;
     //lista vacia
     }
+    else if (list -> current -> next == NULL){
+        //FINAL DE LA LISTA
+        new_node -> prev = list -> current;
+        list -> current -> next = new_node;
+        new_node -> next = NULL;
+    }
     else{
         new_node -> prev = list -> current;
-        new_node -> next = list -> current -> next;
+        new_node -> next = NULL;
         list -> current -> next -> prev = new_node;
         list -> current -> next = new_node;
-    }
      
+        
+    }   
     
 }
 
