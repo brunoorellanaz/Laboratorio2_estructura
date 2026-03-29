@@ -99,7 +99,7 @@ void pushFront(List * list, void * data) {
     new_node = createNode( data);
     Node * act = list -> current;
 
-    while (list -> prev != NULL){
+    while (act -> prev != NULL){
         if( act -> prev == NULL){
             list -> head = new_node;
             list -> head -> next = list -> current;
