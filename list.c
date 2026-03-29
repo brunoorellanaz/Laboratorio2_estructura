@@ -88,7 +88,6 @@ void * prevList(List * list) {
             return dato;
             
         }
-        else return NULL;
     }
     return NULL;
 }
